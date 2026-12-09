@@ -1,0 +1,114 @@
+.footer {
+  position: relative;
+  background: var(--cream);
+  padding: clamp(3.5rem, 7vw, 6rem) var(--pad-x) 1.75rem;
+  color: var(--ink);
+  overflow: hidden;
+}
+.footer__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(112, 28, 39, 0.18);
+}
+.footer__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.2em;
+  color: var(--burgundy);
+}
+.footer__role {
+  margin-top: 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.8rem;
+}
+.footer__nav a {
+  position: relative;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color 0.3s;
+}
+.footer__nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1.5px;
+  background: var(--burgundy);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s var(--ease);
+}
+.footer__nav a:hover {
+  color: var(--burgundy);
+}
+.footer__nav a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+.footer__socials {
+  display: flex;
+  gap: 0.6rem;
+}
+.footer__socials a {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(112, 28, 39, 0.35);
+  border-radius: 50%;
+  color: var(--burgundy);
+  transition: background 0.4s var(--ease), color 0.4s var(--ease), transform 0.4s var(--ease);
+}
+.footer__socials a:hover,
+.footer__socials a:focus-visible {
+  background: var(--burgundy);
+  color: var(--cream);
+  transform: translateY(-4px);
+}
+
+.footer__statement {
+  margin: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(3rem, 11.5vw, 11rem);
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+}
+.footer__statement em {
+  font-style: italic;
+  font-weight: 500;
+  text-transform: none;
+  color: var(--terracotta);
+  letter-spacing: -0.02em;
+}
+.footer__line {
+  display: block;
+}
+
+.footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
