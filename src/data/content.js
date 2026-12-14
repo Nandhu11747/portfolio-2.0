@@ -9,7 +9,7 @@ export const site = {
   email: 'nandhunandagopalr@gmail.com',
   github: 'https://github.com/Nandhu11747',
   // TODO: replace with your own LinkedIn profile URL (e.g. https://www.linkedin.com/in/your-handle)
-  linkedin: 'https://www.linkedin.com/in/nandagopal-r-11747/',
+  linkedin: 'https://www.linkedin.com/in/nandagopal-r-ab0537260/',
 };
 
 export const navLinks = [
